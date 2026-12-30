@@ -1,0 +1,6 @@
+{
+  "appId": "com.vibe.pocketcricket",
+  "appName": "Pocket Cricket",
+  "webDir": "dist",
+  "orientation": "portrait"
+}
