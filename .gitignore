@@ -17,4 +17,6 @@ Thumbs.db
 !.vscode/settings.json
 !.vscode/extensions.json
 
-.github/
+# Only the workflows in .github are shared
+.github/*
+!.github/workflows/
